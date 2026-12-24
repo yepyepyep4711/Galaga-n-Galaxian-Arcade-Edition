@@ -1,0 +1,9 @@
+*.gb
+*.gbc
+*.sgb
+*.sn?
+*.sav
+*.sym
+__pycache__/
+release/
+roms/
